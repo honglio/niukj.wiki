@@ -12,7 +12,7 @@
  `</div> <!-- End of .contentWrap -->`
 
 * 在适当情况下使用`<dl>`（定义列表）和 `<blockquote>`（引用段落）。
-* 使用 `<label>` 为表单标注。for属性应与`<input>`对应，这样当点击`<label>`时，`<input>`会被focus。
+* 使用 `<label>` 为表单标注。`for`属性应与`<input>`对应，这样当点击`<label>`时，`<input>`会被选中。
 * 不要用`<input>`的 `size` 属性来设置 `font-size`。用CSS的 `width` 属性。
 * 始终用`<h1>、<h2>、<h3>`来标注标题。
 * 千万不要用`<table>`来布局页面
