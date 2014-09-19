@@ -5,11 +5,11 @@
 * 遇到一长段`<div>`时，需要在首位处加注释。例如：
 
 `<!-- Start of .contentWrap -->
- <div>
+ <div>'
 
     //HTML代码
 
- </div> <!-- End of .contentWrap -->`
+ '</div> <!-- End of .contentWrap -->`
 
 * 在适当情况下使用`<dl>`（定义列表）和 `<blockquote>`（引用段落）。
 * 使用 `<label>` 为表单标注。for属性应与`<input>`对应，这样当点击`<label>`时，`<input>`会被focus。
