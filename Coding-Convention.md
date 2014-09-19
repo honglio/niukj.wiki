@@ -38,23 +38,23 @@
 `$(function(){`
     `//globals here, in CAPS`
 
-    `var SiteSetup = {`
-        `animationSpeed: 100,`
+    var SiteSetup = {
+        animationSpeed: 100,
 
-        `init : function () {`
-            `//fire off all other classes`
-            `if (LightBox.$lightbox.length > 0) {`
-                `LightBox.init();`
-            `}                   `
-        `}`
-    `},`
-    `LightBox = {`
-        `$lightbox: $('.lightbox'),`
+        init : function () {
+            //fire off all other classes
+            if (LightBox.$lightbox.length > 0) {
+                LightBox.init();
+            }                   `
+        }
+    },
+    LightBox = {
+        $lightbox: $('.lightbox'),
 
-        `init : function () {},`
-        `open : function () {},`
-        `close : function () {}`
-    `};`
+        init : function () {},
+        open : function () {},
+        close : function () {}
+    };
 
-    `SiteSetup.init();`
+    SiteSetup.init();
 `});`
