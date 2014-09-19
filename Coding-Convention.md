@@ -4,10 +4,10 @@
 * 使用 `<ul>、<ol>、 <dl>`作为列表的标签。不要用 `<div>` 或 `<p>`。
 * 遇到一长段`<div>`时，需要在首位处加注释。例如：
 
-`<!-- Start of .contentWrap -->
- <div>'
+`<!-- Start of .contentWrap -->'
+'<div>'
 
-    //HTML代码
+    '//HTML代码'
 
  '</div> <!-- End of .contentWrap -->`
 
