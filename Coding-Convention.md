@@ -25,3 +25,36 @@
 * 当某个规则总是优先执行时，允许使用`!important`。如`.error {color:red !important}`。多数情况下，重构CSS来避免`!important`.
 * 使用font-icon, 不要用sprite。icon名称用横线连接。例如：icon-weibo-blue
 
+### JavaScript
+
+* 绝大部分 JavaScript 应放在单独的 js 文件里，然后在<body>的结尾调用。例外jQuery/Modernizr，需要在<head>的结尾调用。
+* 用 Modernizr 进行 feature detect，不要用 jQuery 的 browser detect。
+* jQuery的DOM变量名前应加 $ 。如：$headerChildren。
+* 变量和方法用驼峰模式命名，首字母小写。类名首字母大写。
+* 常量和configuration变量的声明应放在类的开头。
+* 全局变量命名应全部大写，目的是为了提放误改写局部变量。
+* 好的命名方式，如下：
+
+`$(function(){`
+    `//globals here, in CAPS`
+
+    `var SiteSetup = {`
+        `animationSpeed: 100,`
+
+        `init : function () {`
+            `//fire off all other classes`
+            `if (LightBox.$lightbox.length > 0) {`
+                `LightBox.init();`
+            `}                   `
+        `}`
+    `},`
+    `LightBox = {`
+        `$lightbox: $('.lightbox'),`
+
+        `init : function () {},`
+        `open : function () {},`
+        `close : function () {}`
+    `};`
+
+    `SiteSetup.init();`
+`});`
