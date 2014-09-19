@@ -16,3 +16,8 @@
 * 不要用`<input>`的 `size` 属性来设置 `font-size`。用CSS的 `width` 属性。
 * 始终用`<h1>、<h2>、<h3>`来标注标题。
 * 千万不要用`<table>`来布局页面
+
+### CSS
+
+* CSS文件只允许在`<head>` 内引用。
+* 禁止使用JavaScript字体和Flash字体，因为加载太慢。用 @font-face 来引入字体时，字体文件应为 ttf 格式。可用  工具来生成。
