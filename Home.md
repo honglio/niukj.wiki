@@ -5,4 +5,5 @@ This is a long term project, so we need to take the time to do things right and 
 As often I don't describe every issue in full. It's your responsibility to clarify requirements before start implementing.
 
 In addition, you need to follow technical rules contained in this wiki(for developers). It's really important that you follow any process I've described, as I don't have time for 10 developers wanting to do things in 10 different ways. However, processes and rules are also open to suggestion. If you think one of my processes can be improved, please suggest it.
- 
+
+Most of all, I hope you enjoy the tasks and perform quality work. I want to work with people who are happy doing what they do. If the project - or you, or me - isn't a good fit, then it's best for both of us if we end the contract. In most case, I left my developer 5 stars feedback - even who did really poor work. So if the project is not a good fit, don't be afraid to suggest ending the contract.
