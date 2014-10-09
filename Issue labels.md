@@ -10,9 +10,9 @@ We use Github's labels to classify and priorities issues.
 
 ### Importance labels
 
-* pri0-blocker: This is for something which is taking down or holding up the whole site.
-* pri1-critical: A major issue which is causing either interruption to users, or to developers.
-* pri2-important: Anything which should be prioritised, but is not holding anything else up.
+* pri0-blocker: This is for something which is taking down or holding up the whole site. This needs to be fixed today.
+* pri1-critical: A major issue which is causing either interruption to users, or to developers. This should be fixed within a few days.
+* pri2-important: Anything which should be prioritized, but is not holding anything else up.
 * pri3-normal: Normal!
 * pri4-low: Nice to have fixes. They can still be done, especially if it's easy to complete them while fixing something else.
 
