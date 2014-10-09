@@ -37,10 +37,19 @@ Tags are used to help project members filter and see issues which are most suita
 * invalid
 * support
 * task
+* improvement
+* question
 
-### information
+### Information
 * feedback-needed
 * help-needed
 * progress-25
 * progress-50
 * progress-75
+
+### Value
+
+* admin
+* consumer
+* manager
+* developer
