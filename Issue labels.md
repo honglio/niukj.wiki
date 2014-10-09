@@ -28,3 +28,19 @@ Tags are used to help project members filter and see issues which are most suita
 * #nodejs: Back-end/node.js related.
 * #pagespeend: Related to pagespeed improvements.
 * #seo: Related to improving search engine traffic.
+
+### Types
+
+* bug
+* feature
+* idea
+* invalid
+* support
+* task
+
+### information
+* feedback-needed
+* help-needed
+* progress-25
+* progress-50
+* progress-75
