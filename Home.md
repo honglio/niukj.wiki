@@ -17,7 +17,7 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[Git and GitHub Overview|Git and GitHub Overview]]
 * [Project Source Structure](https://github.com/rarkins/keylocationsg/wiki/Project-Source-Structure)
 * Environments
- - [Vagrant Installation and Use](https://github.com/rarkins/keylocationsg/wiki/Vagrant-Installation-and-Use)
+ - [[Vagrant Installation and Use|Vagrant Installation and Use]]
  - [AWS Environments](https://github.com/rarkins/keylocationsg/wiki/AWS-Environments)
 * [Configuration and Environment](https://github.com/rarkins/keylocationsg/wiki/Configuration-and-Environment)
 * [Git Development Workflow](https://github.com/rarkins/keylocationsg/wiki/Git-Development-Workflow)
