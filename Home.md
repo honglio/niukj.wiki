@@ -20,7 +20,7 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
  - [[Vagrant Installation and Use|Vagrant Installation and Use]]
  - [[AWS Environments|AWS Environments]]
 * [[Configuration and Environment|Configuration and Environment]]
-* [Git Development Workflow](https://github.com/rarkins/keylocationsg/wiki/Git-Development-Workflow)
+* [[Git Development Workflow|Git Development Workflow]]
 * [[Code Conventions|Code Conventions]]
 * [[How to work on GitHub Issues|How to work on GitHub Issues]]
 * [[GitHub issue labels|GitHub issue labels]]
