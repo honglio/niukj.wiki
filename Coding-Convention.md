@@ -1,4 +1,4 @@
-# HTML
+## HTML ##
 
 * 使用 `<p>` 来分隔段落。不要用 `<br />`。
 * 使用 `<ul>、<ol>、 <dl>`作为列表的标签。不要用 `<div>` 或 `<p>`。
@@ -17,7 +17,7 @@
 * 始终用`<h1>、<h2>、<h3>`来标注标题。
 * 千万不要用`<table>`来布局页面
 
-# CSS
+## CSS ##
 
 * CSS文件只允许在`<head>` 内引用。
 * 不要使用`@import`引用css文件，用`<link>`。
@@ -26,9 +26,9 @@
 * 当某个规则总是优先执行时，允许使用`!important`。如`.error {color:red !important}`。多数情况下，重构CSS来避免`!important`.
 * 使用font-icon, 不要用sprite。icon名称用横线连接。例如：icon-weibo-blue
 
-# JavaScript #
+## JavaScript ##
 
-## Style ##
+### Style ###
 
 * use **2 spaces** for indentation.
 * max number of formal parameters allowed per function is **5**.
@@ -68,18 +68,18 @@
     SiteSetup.init();
 `});`
 
-## Performance ##
+### Performance ###
 
 * 尽量使用 Modernizr 的 feature detect，避免用 jQuery 的 browser detect。
 * no overwriting prototypes of native objects
 * max cyclomatic complexity 10
 
-## Validation ##
+### Validation ###
 
 To ensure that the code respect the conventions above, we use [[EditorConfig|EditorConfig]] and JSHint.
 
 Your code has to follow these standards. Failing to do so makes the build fail.
 
-### Testing your code against the code standards ###
+#### Testing your code against the code standards ####
 
 To make sure your code satisfies the standards, run `make test-lint` in the Vagrant Virtual Machine (`vagrant ssh`)
