@@ -15,7 +15,7 @@
 
 * 在适当情况下使用`<dl>`（定义列表）和 `<blockquote>`（引用段落）。
 * 始终用`<h1>、<h2>、<h3>`来标注标题, 不要用`<div>`。
-* 不要用`<input>`的 `size` 属性来设置 `font-size`。用CSS的 `width` 属性。
+* 不要用`<input>`的 `size` 属性来设置输入框长度。用CSS的 `width` 属性。
 
 ### Performance ###
 * 使用 `<label>` 为表单标注。`for`属性应与`<input>`对应，这样当点击`<label>`时，`<input>`会被选中。
