@@ -15,10 +15,10 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[Team Communication|Team Communication]]
 * [[Technology We Use|Technology We Use]]
 * [[Git and GitHub Overview|Git and GitHub Overview]]
-* [Project Source Structure](https://github.com/rarkins/keylocationsg/wiki/Project-Source-Structure)
+* [[Project Source Structure|Project Source Structure]]
 * Environments
  - [[Vagrant Installation and Use|Vagrant Installation and Use]]
- - [AWS Environments](https://github.com/rarkins/keylocationsg/wiki/AWS-Environments)
+ - [[AWS Environments|AWS Environments]]
 * [Configuration and Environment](https://github.com/rarkins/keylocationsg/wiki/Configuration-and-Environment)
 * [Git Development Workflow](https://github.com/rarkins/keylocationsg/wiki/Git-Development-Workflow)
 * [[Code Conventions|Code Conventions]]
