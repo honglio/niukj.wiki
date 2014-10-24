@@ -33,28 +33,3 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[Switching between branches|Switching between branches]]
 * [[Mobile Emulation|Mobile Emulation]]
 * [[Working With E-mails|Working With E-mails]]
-
-### Further reading
-
-* [[Personas|Personas]]
-* [[Troubleshooting local/vagrant problems|Troubleshooting local/vagrant problems]]
-* [[LiveReload|LiveReload]]
-* [[Component How-to|Component How-to]]
-
-### FYI only
-* [[Developers and Their Environments|Developers and Their Environments]]
-* [[Screenshot creation and sharing|Screenshot creation and sharing]]
-* [[Screen sharing your development web server|Sharing your development web server]]
-* [[Datasets|Datasets]]
-* [[d3.js-Includes|d3.js-Includes]]
-* [[Stock Photography sites|Stock Photography sites]]
-
-### Admin topics
-* [[Data source versioning|Data source versioning]]
-* [[AWS Administration|AWS Administration]]
-* [[How to merge pull requests|How to merge pull requests]]
-* [[Upgrade Workflow|Upgrade Workflow]]
-* [[Elastic Beanstalk Deployment tools|Elastic Beanstalk Deployment tools]]
-* [[Database Naming Conventions|Database Naming Conventions]]
-* [[Elastic Beanstalk credentials and Vagrant|Elastic Beanstalk credentials and Vagrant]]
-* [[Data import and massaging|Data import and massaging]]
