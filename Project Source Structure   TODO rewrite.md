@@ -61,5 +61,5 @@ Similary, the this directory contains client side apps that are built to the pub
 
 #### test/
 
-These exist inside ``test/```. The client side tests will be refactored to use mocha unless otherwise. `mocha-phantomjs` will be used to run server and client tests once. For new tests please use `mocha` and `sinonjs`. Also, please contribute to this [wiki](https://github.com/rarkins/keylocationsg/issues/193) especially if you are in favor of jasmine and karma.
+These exist inside `test/`. The client side tests will be refactored to use mocha unless otherwise. `mocha-phantomjs` will be used to run server and client tests once. For new tests please use `mocha` and `sinonjs`. Also, please contribute to this [wiki](https://github.com/rarkins/keylocationsg/issues/193) especially if you are in favor of jasmine and karma.
 
