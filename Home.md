@@ -20,7 +20,6 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[How to work on GitHub Issues|How to work on GitHub Issues]]
 * [[GitHub issue labels|GitHub issue labels]]
 * [[Pull Request template|Pull Request template]]
-* [[Front end (Client) Build Process|Front end (Client) Build Process]]
 * [[Testing|Testing]]
 * [[Debugging through Vagrant|Debugging through Vagrant]]
 * [[Grunt Commands|Grunt Commands]]
