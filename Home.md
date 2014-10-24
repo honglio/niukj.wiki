@@ -26,26 +26,26 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[GitHub issue labels|GitHub issue labels]]
 * [[Pull Request template|Pull Request template]]
 * [[Front end (Client) Build Process|Front end (Client) Build Process]]
-* [Testing](https://github.com/rarkins/keylocationsg/wiki/Testing)
+* [[Testing|Testing]]
 * [[Debugging through Vagrant|Debugging through Vagrant]]
 * [[Makefile|Makefile]]
 * [[Responsive Web Design and Testing|Responsive Web Design and Testing]]
 * [[Switching between branches|Switching between branches]]
-* [Mobile Emulation](https://github.com/rarkins/keylocationsg/wiki/Mobile-Emulation)
-* [Working With E-mails](https://github.com/rarkins/keylocationsg/wiki/Working-With-E-mails)
+* [[Mobile Emulation|Mobile Emulation]]
+* [[Working With E-mails|Working With E-mails]]
 
 ### Further reading
 
 * [[Personas|Personas]]
 * [[Troubleshooting local/vagrant problems|Troubleshooting local/vagrant problems]]
-* [LiveReload](https://github.com/rarkins/keylocationsg/wiki/LiveReload)
+* [[LiveReload|LiveReload]]
 * [[Component How-to|Component How-to]]
 
 ### FYI only
 * [[Developers and Their Environments|Developers and Their Environments]]
 * [[Screenshot creation and sharing|Screenshot creation and sharing]]
 * [[Screen sharing your development web server|Sharing your development web server]]
-* [Datasets](https://github.com/rarkins/keylocationsg/wiki/Datasets)
+* [[Datasets|Datasets]]
 * [[d3.js-Includes|d3.js-Includes]]
 * [[Stock Photography sites|Stock Photography sites]]
 
@@ -53,8 +53,8 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[Data source versioning|Data source versioning]]
 * [[AWS Administration|AWS Administration]]
 * [[How to merge pull requests|How to merge pull requests]]
-* [Upgrade Workflow](https://github.com/rarkins/keylocationsg/wiki/Upgrade-Workflow)
-* [Elastic Beanstalk Deployment tools](https://github.com/rarkins/keylocationsg/wiki/Elastic-Beanstalk-Deployment-tools)
-* [Database Naming Conventions](https://github.com/rarkins/keylocationsg/wiki/Database-Naming-Conventions)
-* [Elastic Beanstalk credentials and Vagrant](https://github.com/rarkins/keylocationsg/wiki/Elastic-Beanstalk-credentials-and-Vagrant)
+* [[Upgrade Workflow|Upgrade Workflow]]
+* [[Elastic Beanstalk Deployment tools|Elastic Beanstalk Deployment tools]]
+* [[Database Naming Conventions|Database Naming Conventions]]
+* [[Elastic Beanstalk credentials and Vagrant|Elastic Beanstalk credentials and Vagrant]]
 * [[Data import and massaging|Data import and massaging]]
