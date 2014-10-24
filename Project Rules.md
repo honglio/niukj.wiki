@@ -2,7 +2,7 @@ These rules are not in order of importance. They are numbered simply so they can
 
 1. Never commit to `develop` or `master`
 * Never merge a Pull Request
-* If you accidentally do either of the above, notify @everyone on slack and then notify @rarkins via slack message and Skype. It will need to be reverted and nobody should merge or branch from `develop` until that's done.
+* If you accidentally do either of the above, notify @everyone on slack and then notify @honglio via slack message and Skype. It will need to be reverted and nobody should merge or branch from `develop` until that's done.
 * Mistakes that waste your own time are bad, but mistakes that waste everyone's time are far worse.
 * Minimise wasting your time by always asking for second opinions before doing anything that will take a lot of time.
 * The website must be fast loading. Understand [Pagespeed](https://developers.google.com/speed/pagespeed/) concepts and try not to commit anything which slows down the user experience.
@@ -15,6 +15,6 @@ These rules are not in order of importance. They are numbered simply so they can
 * Don't write any frontend UI feature (inputs, popups, modals, etc) unless you have the ability to test them on a real iOS or Android device
 * Collaborate and ask others opinions as much as possible
 * Don't assign issues which are too difficult for you or are outside your skillset
-* Don't start work on an issue unless you know *how* you'll implement it and have had a second opinion confirm that (e.g. @rarkins or @kayoub5 but can be others too - the important thing is you're not making a bad decision all on your own)
+* Don't start work on an issue unless you know *how* you'll implement it and have had a second opinion confirm that (e.g. @honglio but can be others too - the important thing is you're not making a bad decision all on your own)
 * Don't start work on issues that will take you longer than one week from start to merge. This includes PR review and update time.
 * If you have submitted a PR and received comments, be as quick as possible to make the fixes and resubmit
