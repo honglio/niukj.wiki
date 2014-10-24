@@ -32,4 +32,3 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[Responsive Web Design and Testing|Responsive Web Design and Testing]]
 * [[Switching between branches|Switching between branches]]
 * [[Mobile Emulation|Mobile Emulation]]
-* [[Working With E-mails|Working With E-mails]]
