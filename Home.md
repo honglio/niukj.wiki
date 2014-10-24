@@ -28,7 +28,7 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[Front end (Client) Build Process|Front end (Client) Build Process]]
 * [[Testing|Testing]]
 * [[Debugging through Vagrant|Debugging through Vagrant]]
-* [[Makefile|Makefile]]
+* [[Grunt Commands|Grunt Commands]]
 * [[Responsive Web Design and Testing|Responsive Web Design and Testing]]
 * [[Switching between branches|Switching between branches]]
 * [[Mobile Emulation|Mobile Emulation]]
