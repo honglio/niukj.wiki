@@ -21,7 +21,6 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[GitHub issue labels|GitHub issue labels]]
 * [[Pull Request template|Pull Request template]]
 * [[Testing|Testing]]
-* [[Debugging through Vagrant|Debugging through Vagrant]]
 * [[Grunt Commands|Grunt Commands]]
 * [[Responsive Web Design and Testing|Responsive Web Design and Testing]]
 * [[Switching between branches|Switching between branches]]
