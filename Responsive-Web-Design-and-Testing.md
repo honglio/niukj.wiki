@@ -13,7 +13,7 @@ The ideal is to test any new front-end display or functionality using a large sc
 You can easily test with your own phone or tablet by:
 1. Check the IP address of your host PC (e.g. your Windows, Linux or Mac computer - not Vagrant). Example: it could be 192.168.0.32
 2. On your phone or tablet - assuming it's on the same network/wifi - navigate to http://192.168.0.32:3000
-3. If your IP address doesn't change often, you can bookmark it on your phone and tablet for quick access
+3. If your IP address can't be accessed, you can exclude it from your firewall list.
 
 An alternative - but not substitute - to real devices is to simply view the webpage at different resolutions. An example extension for most browsers is "Window Resizer". Or you can Google for sites which display sites at different resolutions, such as http://www.viewlike.us/
 
