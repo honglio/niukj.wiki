@@ -15,10 +15,6 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[Team Communication|Team Communication]]
 * [[Technology We Use|Technology We Use]]
 * [[Git and GitHub Overview|Git and GitHub Overview]]
-* [[Project Source Structure|Project Source Structure]]
-* Environments
- - [[Vagrant Installation and Use|Vagrant Installation and Use]]
- - [[AWS Environments|AWS Environments]]
 * [[Configuration and Environment|Configuration and Environment]]
 * [[Git Development Workflow|Git Development Workflow]]
 * [[Code Conventions|Code Conventions]]
