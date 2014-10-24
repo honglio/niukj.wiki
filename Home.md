@@ -15,7 +15,6 @@ Most of all, I hope you enjoy the tasks and perform quality work. I want to work
 * [[Team Communication|Team Communication]]
 * [[Technology We Use|Technology We Use]]
 * [[Git and GitHub Overview|Git and GitHub Overview]]
-* [[Configuration and Environment|Configuration and Environment]]
 * [[Git Development Workflow|Git Development Workflow]]
 * [[Code Conventions|Code Conventions]]
 * [[How to work on GitHub Issues|How to work on GitHub Issues]]
