@@ -53,3 +53,6 @@ Tags are used to help project members filter and see issues which are most suita
 * consumer
 * manager
 * developer
+
+### Pull Request labels
+See [[Pull Request labels|Pull Request labels]]
