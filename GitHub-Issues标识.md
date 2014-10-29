@@ -35,6 +35,3 @@
 * _#nodejs_：后端开发
 * _#pagespeed_：页面加载速度优化
 * _#seo_：搜索引擎流量优化
-
-### Pull Request标识
-见[[Pull Request标识|Pull Request标识]]
