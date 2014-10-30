@@ -37,4 +37,6 @@
 * _#seo_：搜索引擎流量优化
 
 ### Pull Request标识
-见[[Pull Request标识|Pull Request标识]]
+请在每个Pull Request上标明标识。
+* 重要性标识同Issue的标识。
+* 状态标识：如果你希望Pull Request被审核用_2-预备_，否则用_1-等待_
