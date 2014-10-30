@@ -47,4 +47,4 @@
 
 #### Pull Request
 
-Pull Request是把新分支和`develop`或`master`分支的合并请求。Pull Request将会被@honglio审核，已确定是否满足产品需求和代码规范。
+Pull Request是把新分支和`develop`或`master`分支合并的请求。Pull Request将会被@honglio审核，已确定是否满足产品需求和代码规范。
