@@ -1,7 +1,7 @@
 ### 开始前准备
 
 * 克隆或更新(snyc/pull)项目代码从Github客户端。确保你拉取的`develop`分支是最新的。
-* 选择1-2个Github Issues来工作，不要贪多。优先选择最高的优先级并且是预备标签且没有被其他人分派的Issue。[此链接](https://github.com/honglio/niukj/issues?q=is%3Aopen+label%3A2-Ready+no%3Aassignee)是还未被分派的预备标签的任务。首先，在过滤器中选择`pri0-blocker`标签，看看有没有Issue。然后，从过滤器中去掉`pri0-blocker`标签，选择`pri1-critical`标签，看看有没有Issue。以此类推。之后你可以加入其他过滤条件，如`#nodejs`,`#frontend`等。
+* 选择1-2个Github Issues来工作，不要贪多。优先选择最高的优先级并且是预备标签且没有被其他人分派的Issue。[此链接](https://github.com/honglio/niukj/issues?q=is%3Aopen+label%3A2-预备+no%3Aassignee)是还未被分派的预备标签的任务。首先，在过滤器中选择`pri0-blocker`标签，看看有没有Issue。然后，从过滤器中去掉`pri0-blocker`标签，选择`pri1-critical`标签，看看有没有Issue。以此类推。之后你可以加入其他过滤条件，如`#nodejs`,`#frontend`等。
 
 ### 弄清需求
 
