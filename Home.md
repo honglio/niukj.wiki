@@ -11,7 +11,7 @@
 * [[GitHub Issues标识|GitHub Issues标识]]
 * [[Pull Request模板|Pull Request模板]]
 * [[测试|测试]]
-* [[前端测试|响应式测试]]
+* [[前端测试|响应式网页设计与测试]]
 * [[Grunt命令|Grunt命令]]
 * [[数据库命名规范|数据库命名规范]]
 * [[部署守则|部署守则]]
