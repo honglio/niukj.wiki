@@ -4,9 +4,9 @@ Vagrant 提供连续的和可重复的开发环境。这对于每个贡献代码
 ### 安装 Vagrant
 #### Windows
 
-1. 需要先安装[VirtualBox](https://www.virtualbox.org/), [Vagrant](http://www.vagrantup.com) and [GitHub for Windows](https://windows.github.com/). You will also need to have an SSH command-line client, such as from Cygwin or Msysgit or http://sshwindows.sourceforge.net/. Make sure that when you type "ssh" from the command line, that it's working.
-2. Clone the repository (github.com/rarkins/keylocationsg) using the GitHub client
-3. Make sure you're on the `develop` branch
+1. 需要先安装[VirtualBox](https://www.virtualbox.org/), [Vagrant](http://www.vagrantup.com) and [GitHub for Windows](https://windows.github.com/). You will also need to have an SSH command-line client, such as from Cygwin and Msysgit or http://sshwindows.sourceforge.net/. 在shell里运行"ssh"来确定，ssh是否安装好。
+2. 使用小乌龟SVN客户端从SVN服务器克隆代码库(github.com/rarkins/keylocationsg)。
+3. 确保你在`develop`分支
 4. In GitHub for Windows, click on the top right "tools and settings" then "Open a shell here"
 5. In the shell, modify properties of the window so it keeps a really long buffer. I set my width to 120 and buffer height to 9999. I forget if you need to modify the other ones to match the 120 width or if it automatically follows.
 
