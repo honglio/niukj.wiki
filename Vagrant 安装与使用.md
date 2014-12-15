@@ -1,10 +1,10 @@
-### Overview
-Vagrant is used to provide a consistent and repeatable development environment for everyone contributing to the git source code. All development and testing must be done within Vagrant as per the below description. The only commands to run on your host start with `vagrant` - everything else should be run from the Vagrant prompt.
+### 介绍
+Vagrant 提供连续的和可重复的开发环境。这对于每个贡献代码到SVN的程序员都是需要安装的。所有开发和测试都必须在Vagrant环境内部。所有的命令都用`vagrant`开头。
 
-### Installing Vagrant
+### 安装 Vagrant
 #### Windows
 
-1. You need to install [VirtualBox](https://www.virtualbox.org/), [Vagrant](http://www.vagrantup.com) and [GitHub for Windows](https://windows.github.com/). You will also need to have an SSH command-line client, such as from Cygwin or Msysgit or http://sshwindows.sourceforge.net/. Make sure that when you type "ssh" from the command line, that it's working.
+1. 需要先安装[VirtualBox](https://www.virtualbox.org/), [Vagrant](http://www.vagrantup.com) and [GitHub for Windows](https://windows.github.com/). You will also need to have an SSH command-line client, such as from Cygwin or Msysgit or http://sshwindows.sourceforge.net/. Make sure that when you type "ssh" from the command line, that it's working.
 2. Clone the repository (github.com/rarkins/keylocationsg) using the GitHub client
 3. Make sure you're on the `develop` branch
 4. In GitHub for Windows, click on the top right "tools and settings" then "Open a shell here"
