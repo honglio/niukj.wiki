@@ -11,4 +11,4 @@
 * 除非你对git很熟悉，只允许用Github的客户端，不要用git命令。
 * 遵守[[Git使用流程|Git使用流程]]，如果遇到wiki上没有的问题，向@honglio询问，不要猜测或乱用。
 
-有些国内公司不喜欢用github，可用gitlab+tortoiseGit搭建企业内部代码库。详见[[Gitlab 安装与使用|Gitlab 安装与使用]]和
+有些国内公司不喜欢用github，可用gitlab+tortoiseGit搭建企业内部代码库。详见[[Gitlab 安装与使用|Gitlab 安装与使用]]和[[TortoiseGit 问题调试|TortoiseGit 问题调试]]
