@@ -28,7 +28,7 @@ This step is optional, but recommended. After you have installed Vagrant, run `v
 
 1. Run ```vagrant up``` to bring up a Vagrant VM with the project provisioned.
 2. Run ```vagrant ssh``` to connect to the Vagrant VM. 
-3. Run ```klsg``` to start the node.js process.
+3. Run ```make``` to start the node.js process.
 
 ### Overview
 
