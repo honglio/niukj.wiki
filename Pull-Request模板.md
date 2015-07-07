@@ -2,6 +2,16 @@
 
 _e.g._ Add icon font to homepage.
 
+Q	A
+Bug fix?	no
+New feature?	yes
+BC breaks?	no
+Deprecations?	no
+Tests pass?	yes
+Fixed tickets	-
+License	MIT
+Doc PR	-
+
 #### How should this be manually tested?
 
 _e.g._ Open the homepage the icon font will automatically load. 
