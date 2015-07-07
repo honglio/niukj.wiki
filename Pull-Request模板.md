@@ -1,6 +1,3 @@
-#### What does this PR do?
-
-_e.g._ Add icon font to homepage.
 
 Q	|       A
 ------- | ----------
@@ -12,6 +9,10 @@ Tests pass?	| yes
 Fixed tickets	| -
 License	        | MIT
 Doc PR	        | -
+
+#### What does this PR do?
+
+_e.g._ Add icon font to homepage.
 
 #### How should this be manually tested?
 
