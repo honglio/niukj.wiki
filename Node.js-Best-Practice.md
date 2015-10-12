@@ -10,7 +10,7 @@ This is obviously bad, but upon first blush there is no simple way to solve it. 
 
 However, there is a simple way of validating that callbacks are callable which requires only one line of code, and it accounts for optional callbacks as well as checking data type.
 
-```
+```javascript
 callback = (typeof callback === 'function') ? callback : function() {};
 ```
 
