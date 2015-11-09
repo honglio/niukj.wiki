@@ -39,3 +39,41 @@ Vagrant 提供连续的和可重复的开发环境。这对于每个贡献代码
 * 端口被占用（port clashing）:
 
     查看VirtualBox里是否有多个虚拟机VM同时运行，手动关掉其他虚拟机。
+### Suspending, resuming and reloading Vagrant
+
+#### Suspending and resuming
+If you wish to keep Vagrant running at all times, this is fine. If you wish to suspend it but save system state, use ```vagrant suspend```. Then, ```vagrant up``` will resume from where you left off, instead of bringing up a new VM.
+
+#### Reloading
+If changes to the environment require a refresh to Vagrant, then you can run ```vagrant reload --provision```.
+
+#### Restarting
+If you need to delete the current VM and start over, then execute ```vagrant destroy``` to delete the existing VM. After that ```vagrant up``` can be used again to bring up a fresh VM.
+
+### Sharing Vagrant Machine
+
+#### Overview
+Sharing a vagrant machine allow other people to use your vagrant machine remotely, mostly to view web to view local vagrant web pages from another PC/mobile device.
+
+#### Creating a vagrant could account
+To share a vagrant instance you need a vagrant cloud account, it's free and you need to do it only once
+simply visit https://vagrantcloud.com/account/new and create an account.
+
+#### Linking your vagrant 
+To link your vagrant cloud account to your vagrant machine, simply run
+```sh
+vagrant login
+```
+and enter your username and password
+you only need to do this once
+
+#### Sharing your machine
+After creating a vagrant cloud account and linking it to your vagrant machine
+to share a vagrant machine simply run
+```sh
+vagrant share --http 3000
+```
+`3000` being your node port, if you has changed it change `3000` to whatever your port is.
+the sharing URL will show up on the console, if you are having a hard time finding/copying it, visit https://vagrantcloud.com/shares , it will show all vagrant instances currently being shared with an URL to them.
+#### Stop Sharing
+The `vagrant share` command will keep running as long as your instance shared, killing it (^+C) will stop the sharing process.
