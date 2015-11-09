@@ -5,7 +5,8 @@ Vagrant 提供连续的和可重复的开发环境。这对于每个贡献代码
 #### Windows
 
 1. 需要先安装[VirtualBox](ftp://192.168.1.6/dev/VirtualBox-4.3.16-95972-Win.exe), [Vagrant](ftp://192.168.1.6/dev/vagrant_1.6.5.msi)和[小乌龟SVN](ftp://192.168.1.6/dev/TortoiseSVN-1.8.8.25755-x64-svn-1.8.10.msi)。 然后还需安装SSH命令行客户端, 比如[Msysgit](ftp://192.168.1.6/dev/Git-1.9.4-preview20140929.exe). 在安装Msysgit时，到Adjusting your PATH environment时，选择第三项‘Use Git and optional Unix tools from the Windows Command Prompt’。 在shell里运行"ssh"来确定ssh是否安装好。
-2. 使用小乌龟SVN客户端从SVN服务器克隆代码库(github.com/rarkins/keylocationsg)。
+2. 使用小乌龟SVN客户端从SVN服务器克隆代码库(github.com)。
+3.  使用SVN客户端时，如遇到问题，可参见[[TortoiseGit 问题调试|TortoiseGit 问题调试]]
 
 ### 安装vagrant-cachier插件
 
